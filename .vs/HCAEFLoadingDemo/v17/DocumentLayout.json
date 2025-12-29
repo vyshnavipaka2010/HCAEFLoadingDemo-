@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|c:\\vyshnavi paka projects\\hcaefloadingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|c:\\vyshnavi paka projects\\hcaefloadingdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|c:\\vyshnavi paka projects\\hcaefloadingdemo\\data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|solutionrelative:data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|c:\\vyshnavi paka projects\\hcaefloadingdemo\\models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|solutionrelative:models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|c:\\vyshnavi paka projects\\hcaefloadingdemo\\hcaefloadingdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|c:\\vyshnavi paka projects\\hcaefloadingdemo\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99591318-402A-4023-B979-35480D3DE287}|HCAEFLoadingDemo.csproj|solutionrelative:models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:22:15.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T06:21:25.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HCADbContext.cs",
+              "DocumentMoniker": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeDocumentMoniker": "Data\\HCADbContext.cs",
+              "ToolTip": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeToolTip": "Data\\HCADbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:18:54.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HCAEFLoadingDemo",
+              "DocumentMoniker": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo.csproj",
+              "ToolTip": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj",
+              "RelativeToolTip": "HCAEFLoadingDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-29T06:17:53.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeDocumentMoniker": "Models\\Shift.cs",
+              "ToolTip": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeToolTip": "Models\\Shift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:15:53.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Nurse.cs",
+              "DocumentMoniker": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeDocumentMoniker": "Models\\Nurse.cs",
+              "ToolTip": "C:\\Vyshnavi Paka Projects\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeToolTip": "Models\\Nurse.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:14:54.193Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
